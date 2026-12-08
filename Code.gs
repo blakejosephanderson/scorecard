@@ -14,6 +14,7 @@ const SHEET_ID = '1jBuDYqTJ2K6BssjU8AgcrAuwPiqpXtt5aDPQzZ8H8lI';
 const BOOK_URL = 'https://stan.store/blakeanderson/p/projectbased-consulting';
 const PACKAGE_URL = 'https://increase-community.circle.so/clarity-to-scale-package';
 const FROM_NAME = 'Blake Anderson';
+const COMMUNITY_URL = 'https://increase-community.circle.so/join?invitation_token=c5eeb6d8df7ba2e8ee9053c1efa9597c81182801-32813486-6f77-48a5-ab26-92a2076a0e8f';
 
 /* Which stage each of the 12 questions belongs to: Goal 2, Product-market fit 3, Marketing 2, Sales 2, Fulfillment 1, Follow-up 2 */
 const QUESTION_STAGE = [0, 0, 1, 1, 1, 2, 2, 3, 3, 4, 5, 5];
@@ -178,6 +179,11 @@ function buildEmail_(first, r) {
     '<p style="margin:14px 0 0;font-size:13px;color:#d8cfbb">Your $500 session fee is credited toward a consulting engagement or a group coaching package if you move forward.</p>' +
     '<p style="margin:8px 0 0;font-size:13px;color:#d8cfbb">Rather work through it alongside other owners? Explore the <a href="' + PACKAGE_URL + '" style="color:#C8A84B">Package</a>.</p>' +
     '</div>' +
+    '<div style="border:1px solid #E4D9BC;border-radius:4px;padding:20px 20px;margin-top:18px">' +
+    '<div style="font:500 24px/1.15 ' + serif + '">Not ready for a session yet?</div>' +
+    '<p style="margin:8px 0 0">Join my free community. Inside you\'ll find free courses and resources to help you take your business to the next level, alongside other business owners doing the same work.</p>' +
+    '<p style="margin:14px 0 0"><a href="' + COMMUNITY_URL + '" style="display:inline-block;border:2px solid #C8A84B;color:#2E2A25;font:700 13px ' + sans + ';letter-spacing:.06em;text-transform:uppercase;text-decoration:none;padding:12px 20px;border-radius:2px">Join the free community</a></p>' +
+    '</div>' +
     '<p style="margin:24px 0 0">Blake</p>' +
     '<p style="margin:22px 0 0;font-size:12px;color:#5A544B">You\'re getting this email because you took the Revenue Readiness Scorecard. Blake Anderson Consulting.</p>' +
     '</div></div>';
@@ -193,6 +199,7 @@ function buildEmail_(first, r) {
     'Want help fixing this? Book a Strategy Session with Blake: ' + BOOK_URL,
     'Your $500 session fee is credited toward a consulting engagement or a group coaching package if you move forward.',
     'Rather work through it alongside other owners? Explore the Package: ' + PACKAGE_URL, '',
+    'Not ready for a session yet? Join my free community. Inside you\'ll find free courses and resources to help you take your business to the next level, alongside other business owners doing the same work: ' + COMMUNITY_URL, '',
     'Blake', '',
     'You\'re getting this email because you took the Revenue Readiness Scorecard. Blake Anderson Consulting.']).join('\n');
 

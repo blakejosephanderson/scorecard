@@ -147,6 +147,11 @@ header .wrap{display:flex;justify-content:space-between;align-items:flex-end;fle
 .cta .btn{min-height:54px}
 .cta .ghost{background:transparent;color:var(--gold);border:2px solid var(--gold)}
 .cta a.txt{color:var(--gold);text-decoration:underline;text-underline-offset:3px}
+.join{background:var(--band);color:#f2ebd9;padding-block:0 clamp(30px,5vw,56px)}
+.join .wrap{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:20px 40px;align-items:center;border-top:1px solid #4a443b;padding-top:clamp(26px,4vw,40px)}
+.join h2{font-family:var(--serif);font-size:clamp(28px,3.6vw,38px);line-height:1.05;margin:0 0 10px;font-weight:400;text-wrap:balance}
+.join p{margin:0;color:#d8cfbb;max-width:56ch}
+.join .btn{min-height:54px;background:transparent;color:var(--gold);border:2px solid var(--gold)}
 .again{padding-block:0 30px}
 
 footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px 16px;padding-block:14px;border-top:1px solid var(--line);font-size:13px;color:var(--soft)}
@@ -154,7 +159,7 @@ body.done footer{background:var(--band);color:#bdb4a3}
 body.done footer .wrap{border-top:1px solid #4a443b;color:#bdb4a3;max-width:1080px}
 body.done footer .gold{color:var(--gold)}
 
-@media(max-width:820px){.top,.card,.cta .wrap{grid-template-columns:minmax(0,1fr)}.gauge{max-width:460px;width:100%;justify-self:center}}
+@media(max-width:820px){.top,.card,.cta .wrap,.join .wrap{grid-template-columns:minmax(0,1fr)}.gauge{max-width:460px;width:100%;justify-self:center}}
 @media(max-width:640px){
  .opts{grid-template-columns:minmax(0,1fr);gap:8px}
  .opts button{flex-direction:row;justify-content:flex-start;gap:16px;min-height:56px;padding:8px 16px;text-align:left}
@@ -266,6 +271,13 @@ body.done footer .gold{color:var(--gold)}
 <p class="fine">Rather work through it alongside other owners? Explore the <a class="txt" href="https://increase-community.circle.so/clarity-to-scale-package" target="_blank" rel="noopener">Package</a>.</p>
 </div>
 <div class="btns"><a class="btn" href="https://stan.store/blakeanderson/p/projectbased-consulting" target="_blank" rel="noopener">Book a Strategy Session</a><a class="btn ghost" href="https://increase-community.circle.so/clarity-to-scale-package" target="_blank" rel="noopener">Explore the Package</a></div>
+</div></section>
+<section class="join"><div class="wrap wide">
+<div>
+<h2>Not ready for a session yet?</h2>
+<p>Join my free community. Inside you'll find free courses and resources to help you take your business to the next level, alongside other business owners doing the same work.</p>
+</div>
+<div class="btns"><a class="btn" href="https://increase-community.circle.so/join?invitation_token=c5eeb6d8df7ba2e8ee9053c1efa9597c81182801-32813486-6f77-48a5-ab26-92a2076a0e8f" target="_blank" rel="noopener">Join the free community</a></div>
 </div></section>
 </div>
 </main>
