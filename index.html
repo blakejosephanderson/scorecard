@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Revenue Readiness Scorecard | Blake Anderson</title>
+<meta name="claude:search" content="Revenue Readiness Scorecard, a 12-question self-assessment for business owners. People score statements from 0 to 5, add their name and email, then see a dial score out of 60, six stage bars from Goal to Follow-up, a Start here recommendation and an invitation to book a strategy session. Cream, charcoal and gold styling.">
+<meta name="description" content="Twelve questions, about three minutes. Find exactly where your revenue is leaking, from your goal to follow-up, and where to start.">
+<meta property="og:title" content="Revenue Readiness Scorecard">
+<meta property="og:description" content="Twelve questions, about three minutes. Find exactly where your revenue is leaking, and where to start.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* Brand Kit, Clarity to Scale: charcoal #2E2A25, gold #C8A84B, cream #F2EBD9, terracotta #A0442A, warm gray #5A544B, soft sand #E4D9BC
+   Cormorant Garamond for statements and headlines, Montserrat for body and bold caps labels */
+:root{color-scheme:light dark;--bg:light-dark(#F2EBD9,#2E2A25);--ink:light-dark(#2E2A25,#F2EBD9);--soft:light-dark(#5A544B,#c9bfa9);--line:light-dark(#d9ccaa,#4a443d);--panel:light-dark(#E4D9BC,#38332d);--track:light-dark(#E4D9BC,#45403a);--gold:#C8A84B;--rust:light-dark(#A0442A,#C8A84B);--green:light-dark(#4b7a3f,#8fbf7a);--amber:light-dark(#b8790f,#e3ab48);--red:light-dark(#A0442A,#e07a5a);--band:#2E2A25;--field:light-dark(#fffaf0,#38332d);--serif:'Cormorant Garamond',Georgia,serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 Montserrat,system-ui,-apple-system,"Segoe UI",sans-serif;min-height:100dvh;display:flex;flex-direction:column;overflow-x:clip}
+[hidden]{display:none!important}
+.wrap{width:100%;max-width:860px;margin:0 auto;padding-left:max(5vw,18px,env(safe-area-inset-left,0px));padding-right:max(5vw,18px,env(safe-area-inset-right,0px))}
+.wide{max-width:1080px}
+main{flex:1}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+h1:focus,h3:focus{outline:none}
+
+/* header */
+header .wrap{display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:4px 16px;padding-block:18px 0}
+.brand{font-weight:700;font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--soft)}
+.who{font-family:var(--serif);font-weight:500;font-size:26px;line-height:1}
+.tag{color:var(--rust);font-size:14px;font-weight:500}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;font:700 14px Montserrat,sans-serif;text-transform:uppercase;letter-spacing:.06em;min-height:52px;padding:0 26px;border-radius:2px;cursor:pointer;background:var(--gold);color:#2E2A25;border:0;text-decoration:none}
+.btn:disabled{opacity:.4;cursor:not-allowed}
+.link{background:none;border:0;color:var(--soft);font:600 15px Montserrat,sans-serif;padding:0;cursor:pointer}
+
+/* intro */
+.intro{padding-block:clamp(36px,8vw,80px) 40px;max-width:640px}
+.intro .kick{font-weight:700;font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--rust);margin:0 0 12px}
+.intro h1{font-family:var(--serif);font-weight:400;font-size:clamp(40px,7vw,64px);line-height:1.02;margin:0;text-wrap:balance}
+.intro .lede{margin:18px 0 0;color:var(--soft);font-size:17px}
+.intro ul{margin:22px 0 0;padding:0;list-style:none;display:grid;gap:8px}
+.intro li{display:flex;gap:10px;align-items:baseline}
+.intro li::before,.get li::before{content:"";flex:none;width:8px;height:8px;border-radius:50%;background:var(--gold);transform:translateY(-2px)}
+.intro .btn{margin-top:30px;min-width:min(100%,280px)}
+.intro .note{margin:14px 0 0;font-size:14px;color:var(--soft)}
+
+/* progress */
+.prog{padding-top:22px}
+.rail{display:flex;gap:4px}
+.rail .seg{height:8px;border-radius:4px;background:var(--panel);overflow:hidden;position:relative}
+.rail .seg i{position:absolute;inset:0;background:var(--gold);transform-origin:left;transform:scaleX(0);transition:transform .4s ease}
+.rail .seg.on{outline:2px solid var(--ink);outline-offset:2px}
+.where{display:flex;justify-content:space-between;flex-wrap:wrap;gap:2px 12px;margin-top:12px;font-size:13px}
+.where b{font-weight:700;text-transform:uppercase;letter-spacing:.08em}
+.where span{color:var(--soft)}
+
+/* question */
+.q{padding-block:clamp(28px,6vw,56px) 12px}
+.q h1{font-family:var(--serif);font-weight:400;font-size:clamp(30px,5.2vw,44px);line-height:1.15;margin:0;text-wrap:pretty;max-width:26ch}
+.hint{color:var(--soft);margin:14px 0 0;font-size:15px}
+.opts{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;margin-top:26px}
+.opts button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;min-height:104px;padding:12px 6px;border:2px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);font:inherit;cursor:pointer;text-align:center;transition:border-color .15s,background .15s;-webkit-tap-highlight-color:transparent}
+.opts .n{font-family:var(--serif);font-size:38px;font-weight:500;line-height:1}
+.opts .l{font-size:12px;font-weight:600;line-height:1.3;color:var(--soft)}
+@media(hover:hover){.opts button:hover{border-color:var(--gold)}}
+.opts button[aria-checked=true]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.opts button[aria-checked=true] .l{color:var(--bg)}
+.nav{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-block:26px 32px}
+
+/* email form */
+.form{padding-block:clamp(28px,6vw,56px) 32px;max-width:560px}
+.form .done{font-weight:700;font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--rust);margin:0 0 10px}
+.form h1{font-family:var(--serif);font-weight:400;font-size:clamp(34px,6vw,50px);line-height:1.1;margin:0;text-wrap:balance}
+.form .lede{margin:14px 0 0;color:var(--soft)}
+.get{margin:18px 0 0;padding:0;list-style:none;display:grid;gap:8px}
+.get li{display:flex;gap:10px;align-items:baseline}
+.f{display:grid;gap:6px;margin-top:22px}
+.f label{font-weight:700;font-size:12px;text-transform:uppercase;letter-spacing:.08em}
+.f input{font:16px Montserrat,sans-serif;min-height:52px;padding:0 14px;border:2px solid var(--line);border-radius:4px;background:var(--field);color:var(--ink)}
+.f input:focus{outline:none;border-color:var(--gold)}
+.f input[aria-invalid=true]{border-color:var(--rust)}
+.names{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 14px}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.err{color:var(--rust);font-size:14px;min-height:1.4em;margin:6px 0 0}
+#go{width:100%;margin-top:14px;font-size:15px;min-height:56px}
+.priv{margin:14px 0 0;font-size:13px;color:var(--soft)}
+#formBack{padding-top:16px}
+
+/* results */
+.res-head{padding-top:26px}
+.res-head h1{font-family:var(--serif);font-size:clamp(36px,5.4vw,56px);line-height:1;font-weight:400;margin:0 0 8px;text-wrap:balance;max-width:20ch}
+.res-head .lede{color:var(--soft);margin:0 0 10px;max-width:60ch}
+.sent{font-size:14px;color:var(--soft);margin:0 0 22px;min-height:1.6em}
+.top{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(20px,4vw,48px);align-items:start;padding-bottom:28px}
+.gauge{border:1px solid var(--line);border-radius:4px;padding:18px 18px 20px}
+.fig{position:relative;height:210px}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.score{position:absolute;left:0;right:0;bottom:4px;text-align:center}
+.score b{display:inline-block;font-family:var(--serif);font-weight:500;font-size:clamp(56px,8vw,72px);line-height:.9;padding:0 10px 6px;border-bottom:3px solid var(--gold);font-variant-numeric:lining-nums tabular-nums}
+.score span{display:block;font-size:14px;color:var(--soft);margin-top:6px}
+.verdict{font-family:var(--serif);font-style:italic;font-weight:500;font-size:23px;line-height:1.3;text-align:center;margin:14px 0 0;text-wrap:balance}
+.vline{color:var(--soft);text-align:center;margin:8px auto 0;max-width:44ch;text-wrap:balance}
+.stages h2,.start h2,.rest h2{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--soft);margin:0 0 12px}
+.row{display:grid;grid-template-columns:9.5em minmax(0,1fr) 3.2em;align-items:center;gap:6px 12px;padding:9px 0;border-bottom:1px solid var(--line)}
+.row:last-of-type{border-bottom:0}
+.nm{font-weight:700;font-size:15px;line-height:1.2}
+.nm small{display:block;font-weight:500;font-size:13px;color:var(--soft)}
+.tr{position:relative;height:22px;background:var(--track);border-radius:4px}
+.fl{height:100%;border-radius:4px;width:0;transition:width .7s cubic-bezier(.2,.7,.2,1)}
+.g .fl{background:var(--green)}.a .fl{background:var(--amber)}.r .fl{background:var(--red)}
+.ticks{position:absolute;inset:0;display:flex;pointer-events:none}
+.ticks i{flex:1;border-right:1px solid var(--bg)}
+.ticks i:last-child{border:0}
+.val{font-weight:800;text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.st{grid-column:2/4;display:flex;gap:8px;align-items:center;font-size:13px;color:var(--soft);margin-top:-2px}
+.flag{background:var(--rust);color:#f2ebd9;font-weight:700;font-size:13px;padding:2px 9px;border-radius:12px;white-space:nowrap}
+.dot{width:9px;height:9px;border-radius:50%;flex:none;display:inline-block}
+.g .dot{background:var(--green)}.a .dot{background:var(--amber)}.r .dot{background:var(--red)}
+.key{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:13px;color:var(--soft);margin-top:10px}
+.key span{display:flex;align-items:center;gap:6px}
+.start{border-top:1px solid var(--line);padding-block:28px}
+.card{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(18px,4vw,44px);background:var(--panel);border-radius:4px;padding:clamp(18px,3vw,30px);border-left:6px solid var(--red)}
+.card.amber{border-left-color:var(--amber)}.card.green{border-left-color:var(--green)}
+.card h3{font-family:var(--serif);font-size:clamp(30px,3.8vw,40px);line-height:1.05;font-weight:400;margin:4px 0 12px;text-wrap:balance}
+.card .cw{font-size:14px;font-weight:700;color:var(--soft);margin:0}
+.card p{margin:0 0 10px;max-width:62ch}
+.step{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:16px 18px;align-self:start}
+.step h4{margin:0 0 6px;font-size:15px}
+.step p{margin:0}
+.rest{padding-bottom:30px}
+.rest ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(15em,1fr));gap:12px}
+.rest li{border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.rest li b{display:flex;align-items:center;gap:8px;margin-bottom:4px}
+.rest li.g{border-top:4px solid var(--green)}.rest li.a{border-top:4px solid var(--amber)}.rest li.r{border-top:4px solid var(--red)}
+.rest li p{margin:0;color:var(--soft);font-size:15px}
+.cta{background:var(--band);color:#f2ebd9;padding-block:clamp(30px,5vw,56px)}
+.cta .wrap{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:20px 40px;align-items:center}
+.cta h2{font-family:var(--serif);font-size:clamp(34px,4.6vw,48px);line-height:1;margin:0 0 10px;font-weight:400;text-wrap:balance}
+.cta p{margin:0;color:#d8cfbb;max-width:56ch}
+.cta p.fine{font-size:14px;margin-top:10px}
+.btns{display:flex;flex-direction:column;gap:12px;align-items:stretch;max-width:340px}
+.cta .btn{min-height:54px}
+.cta .ghost{background:transparent;color:var(--gold);border:2px solid var(--gold)}
+.cta a.txt{color:var(--gold);text-decoration:underline;text-underline-offset:3px}
+.again{padding-block:0 30px}
+
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px 16px;padding-block:14px;border-top:1px solid var(--line);font-size:13px;color:var(--soft)}
+body.done footer{background:var(--band);color:#bdb4a3}
+body.done footer .wrap{border-top:1px solid #4a443b;color:#bdb4a3;max-width:1080px}
+body.done footer .gold{color:var(--gold)}
+
+@media(max-width:820px){.top,.card,.cta .wrap{grid-template-columns:minmax(0,1fr)}.gauge{max-width:460px;width:100%;justify-self:center}}
+@media(max-width:640px){
+ .opts{grid-template-columns:minmax(0,1fr);gap:8px}
+ .opts button{flex-direction:row;justify-content:flex-start;gap:16px;min-height:56px;padding:8px 16px;text-align:left}
+ .opts .n{font-size:30px;width:1ch}
+ .opts .l{font-size:15px}
+ .nav{position:sticky;bottom:0;background:var(--bg);padding-block:14px;border-top:1px solid var(--line);margin-top:20px}
+ .row{grid-template-columns:7.4em minmax(0,1fr) 2.8em}
+ .fig{height:180px}
+}
+@media(max-width:480px){.names{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){.rail .seg i,.fl{transition:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap" id="hwrap">
+<div><div class="brand">Revenue Readiness Scorecard</div><div class="who">Blake Anderson</div></div>
+<div class="tag">Clarity. Order. Scale.</div>
+</div></header>
+
+<main>
+<!-- Intro -->
+<section id="vIntro" class="wrap intro">
+<p class="kick">12 questions · about three minutes</p>
+<h1 tabindex="-1">Find exactly where your revenue is leaking.</h1>
+<p class="lede">Score 12 statements from 0 to 5 for how true each one is in your business today. You'll see:</p>
+<ul>
+<li>Your Revenue Readiness score out of 60</li>
+<li>How each of six stages scores, from Goal to Follow-up</li>
+<li>Where your revenue is leaking, and your first step to fix it</li>
+</ul>
+<button type="button" class="btn" id="begin">Start the Scorecard</button>
+<p class="note">Answer for what's true today, not what you plan to do.</p>
+</section>
+
+<!-- Questions -->
+<div id="vQuiz" hidden>
+<section class="wrap prog" aria-label="Progress">
+<div class="rail" id="rail"></div>
+<div class="where"><b id="stage"></b><span id="count"></span></div>
+</section>
+<section class="wrap q">
+<h1 id="stmt" tabindex="-1"></h1>
+<p class="hint">Score what's true in your business today, not what you plan to do.</p>
+<div class="opts" id="opts" role="radiogroup" aria-labelledby="stmt"></div>
+<div class="nav"><button type="button" class="link" id="back">← Back</button><button type="button" class="btn" id="next" disabled>Next</button></div>
+</section>
+</div>
+
+<!-- Email -->
+<div id="vEmail" hidden>
+<section class="wrap prog" aria-label="Progress">
+<div class="rail" id="rail2"></div>
+<div class="where"><b>All 6 stages scored</b><span>12 of 12 answered</span></div>
+</section>
+<section class="wrap form">
+<p class="done">Scorecard complete</p>
+<h1 tabindex="-1">Your results are ready.</h1>
+<p class="lede">Add your name and email to see your results here and get a copy in your inbox:</p>
+<ul class="get">
+<li>Your Revenue Readiness score out of 60</li>
+<li>How each of your six stages scored, from Goal to Follow-up</li>
+<li>Where your revenue is leaking, and your first step to fix it</li>
+</ul>
+<form id="f" novalidate>
+<div class="names"><div class="f"><label for="fn">First name</label><input id="fn" name="first_name" autocomplete="given-name" maxlength="80" required></div><div class="f"><label for="ln">Last name</label><input id="ln" name="last_name" autocomplete="family-name" maxlength="80" required></div></div>
+<div class="f"><label for="em">Email</label><input id="em" name="email" type="email" autocomplete="email" inputmode="email" maxlength="200" required></div>
+<div class="hp" aria-hidden="true"><label for="web">Website</label><input id="web" name="website" tabindex="-1" autocomplete="off"></div>
+<p class="err" id="err" aria-live="polite"></p>
+<button id="go" class="btn" type="submit">See my results</button>
+</form>
+<p class="priv">Only your name and email are saved. Your answers aren't stored, and your results go only to your screen and your inbox.</p>
+<button type="button" class="link" id="formBack">← Back to question 12</button>
+</section>
+</div>
+
+<!-- Results -->
+<div id="vResults" hidden>
+<section class="wrap wide res-head">
+<h1 id="title" tabindex="-1">Your results are in</h1>
+<p class="lede">Each stage is scored from your answers, averaged out of 5. Read it top to bottom: problems early in the journey cost you in every stage after them.</p>
+<p class="sent" id="sent" aria-live="polite"></p>
+<div class="top">
+<div class="gauge">
+<div class="fig"><svg id="dial" aria-hidden="true"></svg>
+<div class="score"><b id="total">0</b><span>Revenue readiness score out of 60</span></div></div>
+<p class="verdict" id="verdict"></p>
+<p class="vline" id="vline"></p>
+</div>
+<div class="stages">
+<h2>Your six stages, in journey order</h2>
+<div id="rows"></div>
+<div class="key"><span><i class="dot" style="background:var(--green)"></i>Strong (3.5 and up)</span><span><i class="dot" style="background:var(--amber)"></i>Watch</span><span><i class="dot" style="background:var(--red)"></i>Problem (2 or below)</span></div>
+</div>
+</div>
+</section>
+<section class="start"><div class="wrap wide">
+<h2 id="sh">Start here</h2>
+<div class="card" id="card"></div>
+</div></section>
+<section class="rest"><div class="wrap wide">
+<h2>The rest of your journey</h2>
+<ul id="rest"></ul>
+</div></section>
+<section class="cta"><div class="wrap wide">
+<div>
+<h2>Want help fixing this?</h2>
+<p>Book a Strategy Session with Blake. In one working session you'll walk through your scores, find exactly where your revenue is leaking, and leave with a proven system to turn interest into sales, and sales into profit.</p>
+<p class="fine">Your $500 session fee is credited toward a consulting engagement or a group coaching package if you move forward.</p>
+<p class="fine">Rather work through it alongside other owners? Explore the <a class="txt" href="https://increase-community.circle.so/clarity-to-scale-package" target="_blank" rel="noopener">Package</a>.</p>
+</div>
+<div class="btns"><a class="btn" href="https://stan.store/blakeanderson/p/projectbased-consulting" target="_blank" rel="noopener">Book a Strategy Session</a><a class="btn ghost" href="https://increase-community.circle.so/clarity-to-scale-package" target="_blank" rel="noopener">Explore the Package</a></div>
+</div></section>
+</div>
+</main>
+
+<footer><div class="wrap" id="fwrap"><span>Blake Anderson Consulting</span><span class="gold">Clarity. Order. Scale.</span></div></footer>
+
+<script>
+{
+/* After Blake deploys the Google Apps Script web app, paste its URL here (ends in /exec). */
+const SIGNUP_URL='https://script.google.com/macros/s/AKfycbzA_iNTvw1LKMTOHFqE8Fug7GZVeFwxLpw7PB6_pHt1CHQTZx7BsqlHqe9ImdiRY2yK/exec';
+
+const STAGE_SPLIT=[['Goal',2],['Product-market fit',3],['Marketing',2],['Sales',2],['Fulfillment',1],['Follow-up',2]];
+const KEYS=['goal','pmf','mkt','sales','ful','fu'];
+const LABELS=['Not at all true','Rarely true','Somewhat true','Mostly true','Very true','Absolutely true'];
+const QS=[
+ {s:0,t:'Everyone on my team could tell you our main goal for the next 12 months, and the number we\'re aiming for.'},
+ {s:0,t:'If you asked my team, they\'d name the same top priority for this quarter that I would.'},
+ {s:1,t:'I can describe my ideal client in one sentence, and my last three new clients all fit it.'},
+ {s:1,t:'In the last six months, most of my new clients were strangers who found me, not people who already knew me or were referred.'},
+ {s:1,t:'I charge what my work is worth, and I haven\'t discounted or bent my pricing to win a client in the last six months.'},
+ {s:2,t:'I have at least one way of reaching new people that reliably works, and I know which one.'},
+ {s:2,t:'When I put my offer in front of the right people, enough of them reach out that I\'m rarely worried about where the next client\'s coming from.'},
+ {s:3,t:'I could write out my sales process step by step, from first contact to signed client, and I follow those same steps with every prospect.'},
+ {s:3,t:'I could hand my sales process to someone new tomorrow, and they\'d get close to my results.'},
+ {s:4,t:'I\'ve deliberately designed how working with me feels at every step, and my clients would rave about the process, not just the end result.'},
+ {s:5,t:'In the last 90 days, at least one new client came from a referral or a past client buying again.'},
+ {s:5,t:'I have a set follow-up process that every past client goes through, at set times, and it reliably brings in referrals or repeat work.'}
+];
+
+const STAGES=[
+{k:'goal',n:'Goal',s:'Where you\'re going',
+ h:'You\'re working hard without a clear target.',
+ c:['Without a specific revenue number and a date, every opportunity looks equally urgent, and your time, team and spending drift toward whatever is loudest this week. Every stage after this one inherits that fog.'],
+ f:'Write down one revenue number for the next 12 months. Divide it by your average sale to see how many sales you need each month, and put that number where you\'ll see it every day.',
+ r:'You\'re working hard without a clear target. Without a specific revenue number and a date, every opportunity feels urgent and you can\'t tell whether your effort is paying off.',
+ a:'You have a goal, but it isn\'t steering your week yet. A number written down somewhere won\'t change decisions until it\'s broken into monthly sales and checked regularly.',
+ g:'You know where you\'re going and how you\'ll measure it. Your revenue goal is specific, dated, and shaping how you spend your time.'},
+{k:'pmf',n:'Product-market fit',s:'Offer and buyer',
+ h:'Your offer isn\'t yet something buyers urgently want.',
+ c:['When an offer isn\'t tied to a specific, painful problem for a specific buyer, every sale takes twice the effort and you end up discounting to close. More marketing won\'t fix this. It only spreads the same message further.'],
+ f:'Call five of your best recent customers. Find out what problem made them buy and what almost stopped them, then rewrite your offer in their words.',
+ r:'Buyers don\'t yet see why they need what you sell. When an offer isn\'t tied to a specific, painful problem for a specific buyer, every sale takes twice the effort and price becomes the only conversation.',
+ a:'Some buyers get it, but your offer still takes explaining. You\'ve proven people will pay. Now say what you solve in your buyer\'s own words, so the right people recognize themselves right away.',
+ g:'The right buyers understand your offer and want it. You know who you serve, what problem you solve, and why they choose you over the alternatives.'},
+{k:'mkt',n:'Marketing',s:'Getting attention',
+ h:'Your message isn\'t reaching the right buyers.',
+ c:['If new leads come mostly from referrals and luck, revenue rises and falls with your own energy. The wrong leads take up your sales time, and the right buyers never hear from you.'],
+ f:'Find the one channel that brought you your three best customers. Commit to showing up there every week for the next 90 days with one clear message and one call to action.',
+ r:'Your message isn\'t reaching the right buyers. If new leads come mostly from referrals and luck, your revenue rises and falls with your own energy.',
+ a:'Leads come in, but not on a schedule you can count on. Some channels work some of the time. What\'s missing is consistency and a clear message that brings in the right people, not just more people.',
+ g:'Good-fit buyers find you on a steady schedule. You know which channels bring your best customers, and you show up there consistently.'},
+{k:'sales',n:'Sales',s:'Turning interest into sales',
+ h:'Interest isn\'t turning into sales.',
+ c:['Every lead that stalls is attention you paid for and got nothing back. Without a written sales process, good buyers go quiet because nobody led them to a clear next step.'],
+ f:'Write out every step from first conversation to signed agreement. Then look at your last ten lost deals and mark the step where each one stopped.',
+ r:'Interest isn\'t turning into sales. Every lead that stalls is attention you paid for and lost, and without a clear sales process your results depend on your mood and your memory.',
+ a:'Sales happen, but the process lives in your head. You close deals, but you couldn\'t hand the process to someone else, and good buyers still go quiet without a clear next step.',
+ g:'Your sales process follows the buyer all the way to a decision. Every prospect knows the next step, and your results don\'t depend on having a good week.'},
+{k:'ful',n:'Fulfillment',s:'What the customer experiences',
+ h:'The experience after the sale isn\'t earning trust.',
+ c:['From your customer\'s side, the sale isn\'t over when they pay. That\'s when they decide whether they chose well, and a buyer who feels forgotten won\'t buy again or send anyone your way.'],
+ f:'Map the first 30 days after a purchase from your customer\'s point of view. Add one planned touchpoint each week so they always know what happens next.',
+ r:'After the sale, your customers feel on their own. A buyer who feels forgotten after paying won\'t buy again or refer, and may start to regret the decision.',
+ a:'Customers are served well, but the experience depends on who handles them. Some feel looked after and some feel forgotten, and a planned experience closes that gap.',
+ g:'Customers feel looked after from the contract onward. They know what happens next at every step, and that trust is what leads to repeat business and referrals.'},
+{k:'fu',n:'Follow-up',s:'Repeat and referral',
+ h:'You\'re leaving repeat and referral revenue on the table.',
+ c:['Your happiest customers are your least expensive source of new sales. Without a repeatable follow-up process they drift away, and every new buyer costs full price to find.'],
+ f:'List every customer from the last 12 months. Schedule a personal check-in with each one, and invite the happy ones to leave a review or introduce you to someone who needs what you do.',
+ r:'You\'re leaving repeat and referral revenue on the table. Your happiest customers are your least expensive source of new sales, and without follow-up they drift away.',
+ a:'Some repeat and referral business comes in, but nothing you can plan around. It happens when customers happen to think of you, not because a process brings them back.',
+ g:'Past customers come back and send others your way. Your follow-up process is repeatable, and it generates new leads on its own.'}
+];
+const VERDICTS=[
+ [50,'Ready to scale.','Your revenue engine is in place. Now it\'s about tightening the weakest link and growing on purpose.'],
+ [40,'A solid foundation, with a leak.','Most of your customer journey is working. One or two stages are costing you sales you\'ve already worked hard to earn.'],
+ [25,'Revenue is leaking in several places.','You\'re working hard, but your system isn\'t carrying its share of the load. Fix the earliest stage first and everything after it gets easier.'],
+ [0,'The foundation comes first.','Pushing harder won\'t fix this yet. Getting clear on your goal and your offer will make every hour you put in count for more.']
+];
+
+const $=id=>document.getElementById(id);
+const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const views=['vIntro','vQuiz','vEmail','vResults'];
+const ans=new Array(QS.length).fill(null);
+let i=0,res=null;
+
+function show(v,focusEl){
+ views.forEach(x=>$(x).hidden=x!==v);
+ document.body.classList.toggle('done',v==='vResults');
+ ['hwrap','fwrap'].forEach(id=>$(id).classList.toggle('wide',v==='vResults'));
+ window.scrollTo(0,0);
+ const h=focusEl||$(v).querySelector('h1');if(h)h.focus({preventScroll:true});
+}
+
+function buildRail(el,full){el.innerHTML=STAGE_SPLIT.map(s=>'<div class="seg" style="flex:'+s[1]+'" title="'+s[0]+'"><i'+(full?' style="transform:scaleX(1)"':'')+'></i></div>').join('')}
+buildRail($('rail'));buildRail($('rail2'),true);
+
+function drawQ(){
+ const q=QS[i];
+ let acc=0;
+ [...$('rail').children].forEach((el,k)=>{const c=STAGE_SPLIT[k][1];const f=Math.max(0,Math.min(1,(i-acc)/c));el.firstChild.style.transform='scaleX('+f+')';el.classList.toggle('on',k===q.s);acc+=c});
+ $('stage').textContent='Stage '+(q.s+1)+' of 6 · '+STAGE_SPLIT[q.s][0];
+ $('count').textContent='Question '+(i+1)+' of '+QS.length;
+ $('stmt').textContent=q.t;
+ if(document.activeElement&&document.activeElement.blur)document.activeElement.blur();
+ $('opts').innerHTML=LABELS.map((l,v)=>'<button type="button" role="radio" data-v="'+v+'" aria-checked="'+(ans[i]===v)+'"><span class="n">'+v+'</span><span class="l">'+l+'</span></button>').join('');
+ $('next').disabled=ans[i]===null;
+ $('next').textContent=i===QS.length-1?'Finish':'Next';
+}
+$('begin').addEventListener('click',()=>{i=0;drawQ();show('vQuiz',$('stmt'))});
+$('opts').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;ans[i]=+b.dataset.v;[...$('opts').children].forEach(x=>x.setAttribute('aria-checked',String(x===b)));$('next').disabled=false});
+$('next').addEventListener('click',()=>{if(ans[i]===null)return;if(i<QS.length-1){i++;drawQ();show('vQuiz',$('stmt'))}else{show('vEmail');$('fn').focus()}});
+$('back').addEventListener('click',()=>{if(i>0){i--;drawQ();show('vQuiz',$('stmt'))}else show('vIntro')});
+$('formBack').addEventListener('click',()=>{i=QS.length-1;drawQ();show('vQuiz',$('stmt'))});
+
+/* Scoring: stage average out of 5. Problem at 2 or below, Strong at 3.5 and up. Start here is the earliest Problem stage, or the lowest stage if none. */
+const band=v=>v<=2?'r':v<3.5?'a':'g';
+const word={g:'Strong',a:'Watch',r:'Problem'};
+function score(){
+ const st=STAGES.map((s,k)=>{const a=QS.map((q,j)=>q.s===k?ans[j]:null).filter(x=>x!==null);const avg=a.reduce((x,y)=>x+y,0)/(a.length||1);return {...s,avg,b:band(avg)}});
+ const total=ans.reduce((x,y)=>x+y,0),max=QS.length*5;
+ let start=st.find(s=>s.b==='r');
+ if(!start)start=st.reduce((m,s)=>s.avg<m.avg?s:m,st[0]);
+ return {st,total,max,start,reds:st.filter(s=>s.b==='r').length};
+}
+const verdict=r=>{const t=r.total*60/r.max;return VERDICTS.find(v=>t>=v[0])};
+const dialColour=r=>r.reds>1||r.total/r.max<.45?'var(--red)':r.total/r.max<.8?'var(--amber)':'var(--green)';
+
+const svg=$('dial');
+function drawDial(){
+ if(!res||!svg.clientWidth)return;
+ const W=svg.clientWidth,H=svg.clientHeight;
+ const r=Math.max(40,Math.min(W/2-22,H-26)),cx=W/2,cy=r+14,sw=Math.max(14,r*.16);
+ const pt=v=>{const a=Math.PI*(1-v/res.max);return [cx+r*Math.cos(a),cy-r*Math.sin(a)]};
+ const arc=(a,b)=>{const p=pt(a),q=pt(b);return 'M'+p[0].toFixed(1)+' '+p[1].toFixed(1)+' A'+r+' '+r+' 0 0 1 '+q[0].toFixed(1)+' '+q[1].toFixed(1)};
+ const ticks=[0,15,30,45,60].filter(v=>v<=res.max).map(v=>{const a=Math.PI*(1-v/res.max),x1=cx+(r+sw/2+3)*Math.cos(a),y1=cy-(r+sw/2+3)*Math.sin(a),x2=cx+(r+sw/2+9)*Math.cos(a),y2=cy-(r+sw/2+9)*Math.sin(a);return '<line x1="'+x1.toFixed(1)+'" y1="'+y1.toFixed(1)+'" x2="'+x2.toFixed(1)+'" y2="'+y2.toFixed(1)+'" stroke="var(--soft)" stroke-width="1.5"/>'}).join('');
+ const e=pt(res.total);
+ svg.innerHTML='<path d="'+arc(0,res.max)+'" fill="none" stroke="var(--track)" stroke-width="'+sw+'" stroke-linecap="round"/>'+
+  '<path d="'+arc(0,Math.max(.01,res.total))+'" fill="none" stroke="'+dialColour(res)+'" stroke-width="'+sw+'" stroke-linecap="round"/>'+
+  '<circle cx="'+e[0].toFixed(1)+'" cy="'+e[1].toFixed(1)+'" r="'+(sw/2+3)+'" fill="var(--bg)" stroke="var(--ink)" stroke-width="3"/>'+ticks+
+  (W>=300?'<text x="'+(cx-r)+'" y="'+(cy+sw/2+18)+'" text-anchor="middle" font-size="13" fill="var(--soft)">0</text><text x="'+(cx+r)+'" y="'+(cy+sw/2+18)+'" text-anchor="middle" font-size="13" fill="var(--soft)">'+res.max+'</text>':'');
+}
+new ResizeObserver(drawDial).observe(svg);
+
+function renderResults(first){
+ res=score();
+ $('title').textContent=first+', your results are in';
+ $('total').textContent=res.total;
+ const v=verdict(res);$('verdict').textContent=v[1];$('vline').textContent=v[2];
+ $('sh').textContent=res.reds?'Start here':'Your next gain';
+ $('rows').innerHTML=res.st.map(s=>'<div class="row '+s.b+'"><div class="nm">'+esc(s.n)+'<small>'+esc(s.s)+'</small></div><div class="tr"><div class="fl" data-w="'+(s.avg/5*100).toFixed(1)+'"></div><div class="ticks"><i></i><i></i><i></i><i></i><i></i></div></div><div class="val">'+s.avg.toFixed(1)+'</div><div class="st"><i class="dot"></i>'+word[s.b]+(s===res.start?' <span class="flag">'+(res.reds?'Start here':'Next gain')+'</span>':'')+'</div></div>').join('');
+ const s=res.start;
+ const card=$('card');card.className='card'+(s.b==='r'?'':s.b==='a'?' amber':' green');
+ let hd=s.h,body=s.c;
+ if(s.b!=='r'){const m=s[s.b].match(/^(.+?[.!?])\s+(.*)$/);hd=m?m[1]:s[s.b];body=m?[m[2]]:[]}
+ card.innerHTML='<div><p class="cw">'+esc(s.n)+' · '+s.avg.toFixed(1)+' out of 5</p><h3>'+esc(hd)+'</h3>'+body.map(p=>'<p>'+esc(p)+'</p>').join('')+'</div><div class="step"><h4>Your first step this week</h4><p>'+esc(s.f)+'</p></div>';
+ $('rest').innerHTML=res.st.filter(x=>x!==s).map(x=>'<li class="'+x.b+'"><b><i class="dot"></i>'+esc(x.n)+' · '+x.avg.toFixed(1)+'</b><p>'+esc(x[x.b])+'</p></li>').join('');
+ show('vResults');
+ drawDial();
+ requestAnimationFrame(()=>requestAnimationFrame(()=>document.querySelectorAll('.fl').forEach(f=>f.style.width=f.dataset.w+'%')));
+}
+
+function send(first,last,email){
+ const out=$('sent');
+ if(!SIGNUP_URL){out.textContent='';return}
+ out.textContent='Sending a copy to '+email+'…';
+ const body={first,last,email,website:$('web').value,answers:ans};
+ fetch(SIGNUP_URL,{method:'POST',body:JSON.stringify(body)})
+  .then(r=>r.json()).then(j=>{out.textContent=j&&j.ok?'A copy is on its way to '+email+'.':'We couldn\'t email your copy just now, so take a screenshot to keep these results.'})
+  .catch(()=>{out.textContent='We couldn\'t email your copy just now, so take a screenshot to keep these results.'});
+}
+
+$('f').addEventListener('submit',e=>{
+ e.preventDefault();
+ const fn=$('fn'),ln=$('ln'),em=$('em'),err=$('err');
+ [fn,ln,em].forEach(x=>x.removeAttribute('aria-invalid'));
+ if(!fn.value.trim()){fn.setAttribute('aria-invalid','true');err.textContent='Please add your first name.';fn.focus();return}
+ if(!ln.value.trim()){ln.setAttribute('aria-invalid','true');err.textContent='Please add your last name.';ln.focus();return}
+ if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em.value.trim())){em.setAttribute('aria-invalid','true');err.textContent='Please check your email address.';em.focus();return}
+ if(ans.some(a=>a===null)){err.textContent='Please answer every question first.';return}
+ err.textContent='';
+ const first=fn.value.trim(),last=ln.value.trim(),email=em.value.trim();
+ renderResults(first);
+ send(first,last,email);
+});
+}
+</script>
+</body>
+</html>
